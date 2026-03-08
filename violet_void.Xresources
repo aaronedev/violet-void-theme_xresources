@@ -1,0 +1,23 @@
+! Violet Void colors for Xresources (synced with colors.yml)
+
+*background: #000000
+*foreground: #f0f0f5
+*cursorColor: #ff1a67
+
+*color0: #181818
+*color1: #ff004b
+*color2: #02b17c
+*color3: #7c60d1
+*color4: #29adff
+*color5: #a80065
+*color6: #00a8a4
+*color7: #505050
+
+*color8: #252525
+*color9: #ff1a67
+*color10: #4bfe9b
+*color11: #fd7cff
+*color12: #c7b8ff
+*color13: #ff4294
+*color14: #00fff9
+*color15: #e7e7e7
